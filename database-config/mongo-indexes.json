@@ -1,0 +1,14 @@
+{
+  "collection": "accident_reports",
+  "indexes": [
+    {
+      "key": { "id": 1 },
+      "name": "id_unique",
+      "unique": true
+    },
+    {
+      "key": { "timestamp": -1 },
+      "name": "timestamp_desc"
+    }
+  ]
+}
