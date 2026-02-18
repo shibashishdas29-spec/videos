@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accident Prevention Intelligence Suite</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <header class="topbar">
+      <h1>Accident Prevention Intelligence Suite</h1>
+      <p>YOLOv5 + OpenCV powered collision detection, reporting, and emergency workflow automation.</p>
+    </header>
+
+    <main class="container">
+      <section class="panel glass" id="detection-panel">
+        <h2>Road CCTV & Upload Detection</h2>
+        <p class="section-sub">Upload user footage or run sample simulation feed analysis.</p>
+        <form id="upload-form" class="stacked-form">
+          <label>
+            Incident Location
+            <input type="text" name="location" placeholder="Eg: NH-48 Junction A" required />
+          </label>
+          <label>
+            Camera Source
+            <select name="cameraSource" required>
+              <option value="cctv">CCTV</option>
+              <option value="dashcam">Dashcam</option>
+              <option value="drone">Drone Feed</option>
+            </select>
+          </label>
+          <label>
+            Average Speed (km/h)
+            <input type="number" name="avgSpeed" min="0" placeholder="72" required />
+          </label>
+          <label class="file-input">
+            Video Feed
+            <input type="file" name="video" accept="video/*" required />
+          </label>
+          <div class="cta-row">
+            <button type="submit">Analyze Uploaded Video</button>
+            <button type="button" id="simulate-btn" class="secondary">Run Sample Simulation</button>
+          </div>
+        </form>
+        <div id="analysis-result" class="result-card hidden"></div>
+      </section>
+
+      <section class="panel glass" id="authority-panel">
+        <h2>Authority Alerts & Review Summary</h2>
+        <p class="section-sub">Generate immediate alerts with actionable preventive and remedial measures.</p>
+        <form id="report-form" class="stacked-form">
+          <label>
+            Authority Department
+            <input type="text" name="department" placeholder="City Traffic Control" required />
+          </label>
+          <label>
+            Priority
+            <select name="priority" required>
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+              <option value="critical">Critical</option>
+            </select>
+          </label>
+          <label>
+            Preventive Measures
+            <textarea name="preventiveMeasures" rows="3" placeholder="Speed calming, signal retiming, lane barriers..."></textarea>
+          </label>
+          <label>
+            Remedial Measures
+            <textarea name="remedialMeasures" rows="3" placeholder="Ambulance dispatch, lane shutdown, towing..."></textarea>
+          </label>
+          <button type="submit">Generate Alert & Summary</button>
+        </form>
+        <div id="report-result" class="result-card hidden"></div>
+      </section>
+
+      <section class="panel glass" id="insights-panel">
+        <h2>Accident Analytics Dashboard</h2>
+        <div class="chart-grid">
+          <canvas id="accidentTrendChart" aria-label="Accident trend chart"></canvas>
+          <canvas id="severityChart" aria-label="Severity distribution chart"></canvas>
+        </div>
+        <div class="table-wrap">
+          <table id="summary-table">
+            <thead>
+              <tr>
+                <th>Date & Time</th>
+                <th>Place</th>
+                <th>Severity</th>
+                <th>Survival Rate</th>
+                <th>Speed Alert</th>
+                <th>Footage</th>
+                <th>Observation</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

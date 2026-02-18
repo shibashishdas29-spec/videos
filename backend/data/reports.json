@@ -1,0 +1,28 @@
+[
+  {
+    "id": "seed-001",
+    "timestamp": "2026-01-02T10:20:00.000Z",
+    "location": "Expressway Sector 11",
+    "severity": "medium",
+    "damageClass": "front-impact",
+    "survivalRate": 0.82,
+    "speedAlert": true,
+    "footageUrl": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4",
+    "observation": "Rear-end collision due to sudden braking during congestion.",
+    "detectedObjects": ["car", "truck", "road-divider"],
+    "recommendedAction": "Deploy smart speed warning 500m before choke point."
+  },
+  {
+    "id": "seed-002",
+    "timestamp": "2026-01-03T14:10:00.000Z",
+    "location": "Airport Link Road",
+    "severity": "low",
+    "damageClass": "side-scrape",
+    "survivalRate": 0.96,
+    "speedAlert": false,
+    "footageUrl": "https://samplelib.com/lib/preview/mp4/sample-10s.mp4",
+    "observation": "Minor lane merge conflict; no rollover detected.",
+    "detectedObjects": ["car", "bike"],
+    "recommendedAction": "Improve lane markings and flashing merge indicator."
+  }
+]

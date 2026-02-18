@@ -1,0 +1,30 @@
+{
+  "database": "accident_ai",
+  "collections": {
+    "incidents": {
+      "schema": {
+        "id": "string",
+        "timestamp": "ISODate",
+        "location": "string",
+        "severity": "string",
+        "damageClass": "string",
+        "survivalRate": "number",
+        "speedAlert": "boolean",
+        "footageUrl": "string",
+        "observation": "string",
+        "detectedObjects": ["string"],
+        "recommendedAction": "string"
+      }
+    },
+    "alerts": {
+      "schema": {
+        "reference": "string",
+        "incidentId": "string",
+        "department": "string",
+        "priority": "string",
+        "reviewSummary": "string",
+        "createdAt": "ISODate"
+      }
+    }
+  }
+}

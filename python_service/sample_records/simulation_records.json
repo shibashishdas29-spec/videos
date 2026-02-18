@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-01-12T07:18:00Z",
+    "location": "Ring Road Sector 5",
+    "severity": "high",
+    "damageClass": "multi-vehicle-impact",
+    "survivalRate": 0.71,
+    "speedAlert": true,
+    "footageUrl": "https://samplelib.com/lib/preview/mp4/sample-15s.mp4",
+    "observation": "Chain collision after sudden stop in rain; delayed braking distance observed.",
+    "detectedObjects": ["car", "truck", "bus"],
+    "recommendedAction": "Install weather-sensitive adaptive speed signs and anti-skid surfacing."
+  },
+  {
+    "timestamp": "2026-01-19T16:44:00Z",
+    "location": "Metro Flyover Exit",
+    "severity": "critical",
+    "damageClass": "rollover",
+    "survivalRate": 0.59,
+    "speedAlert": true,
+    "footageUrl": "https://samplelib.com/lib/preview/mp4/sample-20s.mp4",
+    "observation": "SUV rollover due to high-speed lane cut.",
+    "detectedObjects": ["suv", "car", "barrier"],
+    "recommendedAction": "Deploy AI lane discipline monitoring and variable speed governor enforcement."
+  }
+]
