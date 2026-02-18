@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accident Prevention System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Road Accident Detection & Prevention</h1>
+      <p>YOLO + OpenCV powered review and authority response cockpit</p>
+    </header>
+
+    <main class="app-grid">
+      <section class="panel" id="detector-panel">
+        <h2>1) CCTV / Upload Detection</h2>
+        <form id="analysis-form">
+          <label>
+            Upload video footage
+            <input type="file" id="videoInput" name="video" accept="video/*" required />
+          </label>
+
+          <div class="inline">
+            <label>
+              Location
+              <input type="text" id="location" value="Downtown Junction" />
+            </label>
+            <label>
+              Speed Limit (km/h)
+              <input type="number" id="speedLimit" value="60" min="20" max="140" />
+            </label>
+          </div>
+
+          <label>
+            Source Type
+            <select id="sourceType">
+              <option>CCTV Feed</option>
+              <option>Bodycam Upload</option>
+              <option>Drone Incident Feed</option>
+              <option>Historical Simulation Record</option>
+            </select>
+          </label>
+
+          <button type="submit">Analyze Accident Risk</button>
+        </form>
+
+        <div id="analysis-output" class="result-card hidden"></div>
+      </section>
+
+      <section class="panel" id="authority-panel">
+        <h2>2) Authority Alerts & Detailed Review</h2>
+        <div id="summary-cards" class="cards"></div>
+        <canvas id="severityChart" height="180"></canvas>
+        <canvas id="survivalChart" height="180"></canvas>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Date-Time</th>
+                <th>Place</th>
+                <th>Damage</th>
+                <th>Alerts</th>
+                <th>Survival %</th>
+                <th>Footage</th>
+              </tr>
+            </thead>
+            <tbody id="report-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "id": "AR-1720001000000",
+  "filename": "1720001000000-demo_accident.mp4",
+  "location": "Central Ring Road - Gate 4",
+  "timestamp": "2026-02-18T12:30:00.000Z",
+  "sourceType": "CCTV Feed",
+  "speedLimit": 60,
+  "severityScore": 74.9,
+  "damageClass": "Severe",
+  "alerts": [
+    "Traffic Control Room Alert",
+    "Authority Dispatch",
+    "Speed Violation Alert"
+  ],
+  "preventiveMeasures": [
+    "Adaptive speed camera calibration",
+    "Lane discipline warning systems"
+  ],
+  "remedialMeasures": [
+    "Emergency lane clearance workflow",
+    "Deploy trauma-care rapid response unit"
+  ],
+  "survivalProbability": 0.42,
+  "analysis": {
+    "collisionEvents": 3,
+    "averageMotionScore": 20.4,
+    "estimatedAverageSpeed": 71.2
+  }
+}
