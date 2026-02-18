@@ -1,0 +1,17 @@
+version: '3.9'
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: road_sentinel
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database/postgres/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+
+  mongodb:
+    image: mongo:7
+    ports:
+      - "27017:27017"

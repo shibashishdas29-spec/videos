@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accident Prevention System</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header class="topbar glass">
+      <h1>Road Sentinel</h1>
+      <nav>
+        <a href="#detection">Detection</a>
+        <a href="#authority">Authority Review</a>
+        <a href="#summary">Analytics</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div>
+          <p class="badge">YOLOv5 + OpenCV + Node + Python</p>
+          <h2>Modern Accident Detection & Prevention</h2>
+          <p>
+            Upload CCTV footage, detect collisions, classify damage severity,
+            generate alerts, and create actionable preventive reports.
+          </p>
+        </div>
+      </section>
+
+      <section id="detection" class="panel">
+        <h3>1) Detection Center</h3>
+        <p>Upload a road CCTV clip to analyze collision risk and speed alerts.</p>
+
+        <form id="uploadForm" class="upload-card">
+          <label class="file-drop" for="videoInput">
+            <input id="videoInput" type="file" accept="video/*" required />
+            <span>Drop or choose video footage</span>
+          </label>
+          <div class="controls">
+            <button type="submit">Analyze Accident Feed</button>
+            <button type="button" id="loadSample">Load Sample Simulation</button>
+          </div>
+        </form>
+
+        <div id="analysisOutput" class="result-grid"></div>
+      </section>
+
+      <section id="authority" class="panel">
+        <h3>2) Authority Alert & Detailed Review</h3>
+        <div class="authority-grid">
+          <article class="card">
+            <h4>Incident Report Builder</h4>
+            <form id="reportForm">
+              <input id="location" placeholder="Location / Road Name" required />
+              <input id="authority" placeholder="Authority Contact" required />
+              <textarea id="measures" placeholder="Preventive & remedial measures taken"></textarea>
+              <button type="submit">Generate Review Summary</button>
+            </form>
+          </article>
+
+          <article class="card" id="latestSummary">
+            <h4>Latest Accident Review</h4>
+            <p>No report generated yet.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="summary" class="panel">
+        <h3>Accident Analytics</h3>
+        <div class="chart-grid">
+          <canvas id="accidentTrend"></canvas>
+          <canvas id="survivalChart"></canvas>
+        </div>
+        <div class="table-wrap">
+          <table id="observationsTable">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Place</th>
+                <th>Severity</th>
+                <th>Survival Rate</th>
+                <th>Observations</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Road Sentinel • Minimal UI • Optimized for responsive monitoring.</small>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

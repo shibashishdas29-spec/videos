@@ -1,0 +1,22 @@
+{
+  "detectResponse": {
+    "collisionProbability": "number",
+    "estimatedSpeedKmh": "number",
+    "damageSeverity": "Low|Moderate|High",
+    "detectedObjects": ["string"],
+    "riskLevel": "Medium|Elevated|Critical",
+    "survivalRatePercent": "number",
+    "observation": "string"
+  },
+  "reportRequest": {
+    "location": "string",
+    "authorityContact": "string",
+    "measuresTaken": "string",
+    "analysis": "detectResponse"
+  },
+  "reportResponse": {
+    "reportId": "uuid",
+    "timestamp": "ISO date",
+    "footageRef": "string"
+  }
+}
